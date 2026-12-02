@@ -73,7 +73,9 @@ Internship build at **Bluestock Fintech**: an ETL pipeline over 14 years of stat
 <td width="50%" valign="top">
 
 #### 🎯 [SkillMetrics: Job-Fit Explorer](https://github.com/pranavsahu99s/skillmetrics)
-Pulls **live openings** from the RemoteOK and Arbeitnow APIs and scores each against a student's skills (JD-fit %), on a normalised SQL schema. Deployed on **AWS EC2**.
+Pulls **live openings** from the RemoteOK and Arbeitnow APIs and scores each against a student's skills (JD-fit %), on a normalised SQL schema. Deployed on **AWS EC2** with nightly S3 backups.
+
+<a href="https://skillmetrics.pranavsahu.me"><img src="https://img.shields.io/badge/▶_Live_demo-skillmetrics.pranavsahu.me-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white"/></a>
 
 `Python` `SQL` `Streamlit` `Plotly` `AWS EC2` `S3`
 
