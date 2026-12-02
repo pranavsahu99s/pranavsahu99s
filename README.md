@@ -43,6 +43,7 @@ class PranavSahu:
 <td width="50%" valign="top">
 
 #### 🤖 [RIVA: AI Desk Companion](https://github.com/pranavsahu99s/riva-desk-companion)
+<a href="https://github.com/pranavsahu99s/riva-desk-companion"><img src="https://raw.githubusercontent.com/pranavsahu99s/riva-desk-companion/main/docs/media/riva.jpg" width="100%"/></a>
 An 8-DOF quadruped that **talks back and walks your desk**. Gemini persona returns JSON body language, ElevenLabs voice streams to the robot over WebSocket, and a **dual-core FreeRTOS** firmware runs an interrupt-driven cliff reflex.
 
 `ESP32-S3` `FreeRTOS` `C++` `React Native` `Gemini` `ElevenLabs`
